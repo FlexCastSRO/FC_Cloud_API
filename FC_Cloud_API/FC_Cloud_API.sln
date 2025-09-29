@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FC_Cloud_API", "FC_Cloud_API\FC_Cloud_API.csproj", "{B9E9C79A-DC9C-44FB-8017-7D49F7084292}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9E9C79A-DC9C-44FB-8017-7D49F7084292}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9E9C79A-DC9C-44FB-8017-7D49F7084292}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9E9C79A-DC9C-44FB-8017-7D49F7084292}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9E9C79A-DC9C-44FB-8017-7D49F7084292}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3BE5218A-E249-405C-A709-6B9526B54B32}
+	EndGlobalSection
+EndGlobal

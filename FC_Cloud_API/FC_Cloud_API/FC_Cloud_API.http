@@ -1,0 +1,6 @@
+@rootURL = http://localhost:5150
+
+GET {{rootURL}}/api/license/hbl_app_guid
+Accept: application/json
+###
+
